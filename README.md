@@ -58,13 +58,6 @@ This is a known limitation of PDF text extraction and not necessarily a logic er
 ### Sentence strategy behavior
 The `sentence` strategy currently groups up to 5 sentences into one chunk, so it does **not** create one chunk per sentence.
 
-## Environment variables
-
-Create a `.env` file with:
-
-```env
-GEMINI_API_KEY=your_gemini_api_key
-POSTGRES_URL=your_postgres_connection_string
 
 ### Script Parameters
 
@@ -83,6 +76,15 @@ The script accepts the following parameters:
   - `sentence`
   - `paragraph`
 
-Example:
-```bash
-python index_documents.py <file_path> --strategy <strategy>
+    Example:
+    ```bash
+    python index_documents.py <file_path> --strategy <strategy>
+
+## Environment variables
+
+Create a `.env` file with:
+
+```env
+GEMINI_API_KEY=your_gemini_api_key
+POSTGRES_URL=your_postgres_connection_string
+
